@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Consulta el catálogo de TechStore." />
+    <title>Productos | TechStore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/styles/base.css" />
+    <link rel="stylesheet" href="assets/styles/layout.css" />
+    <link rel="stylesheet" href="assets/styles/components.css" />
+    <link rel="stylesheet" href="assets/styles/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div data-component="header">
+      <header class="site-header"><div class="site-header__inner container">
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>TechStore</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-navigation">Menú</button>
+        <nav id="site-navigation" class="site-nav" data-site-nav data-open="false" aria-label="Navegación principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="productos.html" aria-current="page">Productos</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
+      </div></header>
+    </div>
+    <main id="contenido" tabindex="-1">
+      <section class="catalog-header">
+        <div class="container">
+          <p class="section-kicker">Catálogo TechStore</p>
+          <h1>Nuestros productos</h1>
+          <p>Equipos seleccionados para acompañar tus tareas, llamadas y momentos de descanso.</p>
+        </div>
+      </section>
+      <section class="catalog container" aria-labelledby="catalog-title">
+        <h2 id="catalog-title" class="visually-hidden">Productos disponibles</h2>
+        <div class="catalog__toolbar">
+          <p id="product-count" aria-live="polite"></p>
+          <fieldset class="filter-group">
+            <legend>Filtrar por categoría</legend>
+            <div class="filter-group__options">
+              <button class="filter-button" type="button" data-category="todos" aria-pressed="true">Todos</button>
+              <button class="filter-button" type="button" data-category="computadores" aria-pressed="false">Computadores</button>
+              <button class="filter-button" type="button" data-category="celulares" aria-pressed="false">Celulares</button>
+              <button class="filter-button" type="button" data-category="audio" aria-pressed="false">Audio</button>
+            </div>
+          </fieldset>
+        </div>
+        <div id="product-list" class="product-grid" aria-live="polite"></div>
+      </section>
+    </main>
+    <div data-component="footer"><footer class="site-footer"><div class="container"><p>© 2026 TechStore. Tecnología para elegir con claridad.</p></div></footer></div>
+    <script type="module" src="assets/scripts/main.js"></script>
+    <script defer src="assets/scripts/productos.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 460" role="img" aria-labelledby="title desc">
+  <title id="title">Tecnología conectada</title>
+  <desc id="desc">Un portátil, un teléfono y unos audífonos unidos por líneas azules.</desc>
+  <rect width="620" height="460" rx="24" fill="#d7edff"/>
+  <path d="M82 135h95m252 0h91M80 329h108m237 0h110M175 135v-50h88m165 50V84h-78M188 329v51h81m159-51v51h-80" fill="none" stroke="#075aa8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="175" cy="135" r="12" fill="#075aa8"/><circle cx="428" cy="135" r="12" fill="#075aa8"/><circle cx="188" cy="329" r="12" fill="#075aa8"/><circle cx="428" cy="329" r="12" fill="#075aa8"/>
+  <rect x="152" y="120" width="240" height="160" rx="12" fill="#073b6f"/>
+  <rect x="166" y="134" width="212" height="132" rx="5" fill="#fff"/>
+  <path d="M132 281h280l25 35H107z" fill="#1f2933"/>
+  <path d="M237 298h70l10 9h-90z" fill="#78c5ff"/>
+  <rect x="414" y="202" width="82" height="156" rx="14" fill="#1f2933"/>
+  <rect x="422" y="214" width="66" height="126" rx="5" fill="#eaf4ff"/>
+  <circle cx="455" cy="349" r="4" fill="#78c5ff"/>
+  <path d="M93 220c0-41 57-41 57 0v66h-18v-66c0-18-21-18-21 0v66H93z" fill="#075aa8"/>
+  <path d="M102 286h40v14h-40z" fill="#073b6f"/>
+</svg>

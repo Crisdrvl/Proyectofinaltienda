@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TechStore: productos tecnológicos para tu día a día." />
+    <title>TechStore | Tecnología clara para ti</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/styles/base.css" />
+    <link rel="stylesheet" href="assets/styles/layout.css" />
+    <link rel="stylesheet" href="assets/styles/components.css" />
+    <link rel="stylesheet" href="assets/styles/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div data-component="header"></div>
+    <main id="contenido" tabindex="-1">
+      <section class="hero">
+        <div class="hero__inner container">
+          <div class="hero__copy">
+            <p class="section-kicker">Tecnología para tu día a día</p>
+            <h1>Elige mejor. Conecta más.</h1>
+            <p class="hero__text">Encuentra equipos confiables para estudiar, trabajar y disfrutar. Te ayudamos a comparar lo importante sin complicaciones.</p>
+            <a class="button button--primary" href="productos.html">Ver productos</a>
+          </div>
+          <div class="hero__visual">
+            <img src="assets/images/hero-techstore.svg" alt="Ilustración de un portátil, un teléfono y audífonos conectados" width="620" height="460" />
+          </div>
+        </div>
+      </section>
+
+      <section class="featured container" aria-labelledby="destacados-title">
+        <div class="section-heading">
+          <p class="section-kicker">Una selección útil</p>
+          <h2 id="destacados-title">Lo que buscas, explicado claro</h2>
+          <p>No necesitas conocer cada especificación para encontrar una buena opción.</p>
+        </div>
+        <div class="featured__grid">
+          <article class="featured-item">
+            <div class="featured-item__icon" aria-hidden="true">⌁</div>
+            <h3>Computadores</h3>
+            <p>Equipos para crear, estudiar y trabajar con fluidez.</p>
+            <a href="productos.html#computadores">Ver computadores</a>
+          </article>
+          <article class="featured-item">
+            <div class="featured-item__icon" aria-hidden="true">◉</div>
+            <h3>Celulares</h3>
+            <p>Potencia y cámaras listas para acompañarte cada día.</p>
+            <a href="productos.html#celulares">Ver celulares</a>
+          </article>
+          <article class="featured-item">
+            <div class="featured-item__icon" aria-hidden="true">⌇</div>
+            <h3>Audio</h3>
+            <p>Audífonos para escuchar con comodidad y detalle.</p>
+            <a href="productos.html#audio">Ver audio</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="guidance">
+        <div class="guidance__inner container">
+          <div>
+            <p class="section-kicker">¿Tienes dudas?</p>
+            <h2>Cuéntanos qué necesitas hacer.</h2>
+          </div>
+          <p>Te orientamos para que elijas un producto que se ajuste a tu uso y presupuesto.</p>
+          <a class="button button--secondary" href="contacto.html">Hablar con nosotros</a>
+        </div>
+      </section>
+    </main>
+    <div data-component="footer"></div>
+    <script type="module" src="assets/scripts/main.js"></script>
+  </body>
+</html>
